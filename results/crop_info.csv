@@ -1,0 +1,131 @@
+﻿path,raw,status
+계란말이_1.png,"```json
+[
+	{""bbox_2d"": [0, 35, 374, 392], ""label"": ""dish""}
+]
+```",full(거의 전체)
+국밥_1.jpg,"```json
+[
+	{""bbox_2d"": [0, 214, 448, 615], ""label"": ""dish""}
+]
+```",crop(70%)
+김밥_1.png,"```json
+[
+	{""bbox_2d"": [10, 43, 657, 280], ""label"": ""main Korean dish""}
+]
+```",crop(82%)
+김치볶음밥_1.jpg,"```json
+[
+	{""bbox_2d"": [0, 73, 448, 556], ""label"": ""main Korean dish""}
+]
+```",crop(91%)
+김치찜_1.jpg,"```json
+[
+	{""bbox_2d"": [0, 85, 447, 569], ""label"": ""main Korean dish""}
+]
+```",crop(91%)
+낙곱새_1.jpg,"```json
+[
+	{""bbox_2d"": [50, 234, 416, 616], ""label"": ""main Korean dish""}
+]
+```",crop(63%)
+냉면_1.jpg,"```json
+[
+	{""bbox_2d"": [0, 34, 448, 615], ""label"": ""main Korean dish""}
+]
+```",full(거의 전체)
+돈카츠_1.jpg,"```json
+[
+	{""bbox_2d"": [0, 0, 293, 306], ""label"": ""main Korean dish""}
+]
+```",crop(38%)
+된장찌개_1.png,"```json
+[
+	{""bbox_2d"": [90, 87, 514, 469], ""label"": ""main Korean dish""}
+]
+```",crop(70%)
+떡볶이_1.jpg,"```json
+[
+	{""bbox_2d"": [0, 175, 448, 616], ""label"": ""main Korean dish""}
+]
+```",crop(77%)
+만두_1.jpg,"```json
+[
+	{""bbox_2d"": [0, 193, 328, 426], ""label"": ""main Korean dish""}
+]
+```",crop(35%)
+미역국_1.png,"```json
+[
+	{""bbox_2d"": [46, 37, 428, 339], ""label"": ""main Korean dish""}
+]
+```",crop(90%)
+보쌈_1.jpg,"```json
+[
+	{""bbox_2d"": [150, 143, 409, 317], ""label"": ""main Korean dish""}
+]
+```",crop(22%)
+불고기_1.png,"```json
+[
+	{""bbox_2d"": [0, 0, 364, 419], ""label"": ""main Korean dish""}
+]
+```",full(거의 전체)
+비빔밥_1.png,"```json
+[
+	{""bbox_2d"": [76, 0, 580, 439], ""label"": ""main Korean dish""}
+]
+```",crop(94%)
+삼겹살_1.png,"```json
+[
+	{""bbox_2d"": [0, 74, 448, 615], ""label"": ""main Korean dish""}
+]
+```",crop(95%)
+순두부찌개_1.jpg,"```json
+[
+	{""bbox_2d"": [78, 0, 369, 325], ""label"": ""main Korean dish""}
+]
+```",crop(43%)
+양념치킨_1.png,"```json
+[
+	{""bbox_2d"": [65, 4, 327, 470], ""label"": ""main Korean dish""}
+]
+```",crop(83%)
+잡채_1.png,"```json
+[
+	{""bbox_2d"": [0, 45, 364, 417], ""label"": ""main Korean dish""}
+]
+```",crop(96%)
+제육덮밥_1.jpg,"```json
+[
+	{""bbox_2d"": [60, 310, 384, 597], ""label"": ""main Korean dish""}
+]
+```",crop(45%)
+족발_1.png,"```json
+[
+	{""bbox_2d"": [0, 7, 504, 386], ""label"": ""main Korean dish""}
+]
+```",full(거의 전체)
+짜장면_1.jpg,"```json
+[
+	{""bbox_2d"": [48, 175, 349, 423], ""label"": ""main Korean dish""}
+]
+```",crop(36%)
+짬뽕_1.png,"```json
+[
+	{""bbox_2d"": [0, 0, 615, 448], ""label"": ""main Korean dish""}
+]
+```",full(거의 전체)
+칼국수_1.png,"```json
+[
+	{""bbox_2d"": [0, 0, 560, 483], ""label"": ""main Korean dish""}
+]
+```",full(거의 전체)
+파전_1.png,"```json
+[
+	{""bbox_2d"": [0, 47, 448, 439], ""label"": ""main Korean dish""}
+]
+```",crop(97%)
+한식밥상_1.jpg,"```json
+[
+	{""bbox_2d"": [203, 245, 339, 518], ""label"": ""main Korean dish""}
+]
+```",crop(18%)

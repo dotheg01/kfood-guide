@@ -10,5 +10,6 @@
 | `v3_*` | 04 | 질문-답변, 처음 보는 음식, 망각 확인 |
 | `v4_*` | 05–06 | '목록 밖' 학습, 모름 점수 |
 | `v4_threshold_curve.png`, `pipeline_final.csv` | 06 | 임계값 곡선, 2단계 구조 최종 비교 |
-| `my_photos_*` | 07 | 실전 테스트 |
-| `crop_*`, `crops/` | 08 | 잘라내기 실험 |
+| `my_photos_*` | 07 | 실전 테스트 (`my_photos_upright_*`: 사진을 바로 세운 뒤 결과, `my_photos_rotation_compare.csv`: 누운 사진과 비교) |
+| `crop_*`, `my_photos_crop_*`, `crops/`, `crops_own_grid.jpg` | 08 | 잘라내기 실험 (그림은 직접 찍은 사진만, 절반 크기) |
+| `gate_4bit_vs_fp16.csv`, `gate_4bit_val_scores.csv` | 09 | 4bit 모름 점수와 fp16 비교, 4bit 임계값 재검증 |
