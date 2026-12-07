@@ -1,0 +1,67 @@
+﻿dish,column,before (AI 초안),after (검수)
+비빔밥,name_en,Mixed rice bowl,Bibimbap
+비빔밥,description,"Rice topped with seasoned vegetables, a fried egg and gochujang, mixed before eating.","Rice topped with seasoned vegetables and gochujang, often with beef or egg, mixed before eating."
+비빔밥,main_ingredients,"rice, vegetables, egg, gochujang, beef (often)","rice, seasoned vegetables, gochujang, beef (often), egg (optional), sesame oil, clam broth (regional variant)"
+비빔밥,seafood,no,often
+김밥,name_en,Seaweed rice roll,Gimbap
+김밥,main_ingredients,"rice, seaweed, egg, pickled radish, ham, fish cake","rice, seaweed, spinach, carrot, pickled radish, sesame oil, meat (optional), egg (optional), ham (optional), fish cake (optional)"
+김밥,beef,no,often
+김치볶음밥,romanization,Kimchi-bokkeumbap,Kimchibokkeumbap
+김치볶음밥,description,"Rice stir-fried with chopped kimchi, often topped with a fried egg.","Rice fried with chopped kimchi, with optional meat, vegetables or egg."
+김치볶음밥,main_ingredients,"rice, kimchi, egg, pork or spam (often)","rice, kimchi, beef or pork (optional), onion, green onion, egg (optional)"
+김치볶음밥,beef,no,often
+불고기,name_en,Marinated grilled beef,Bulgogi
+불고기,main_ingredients,"beef, soy sauce, sugar, garlic, onion","beef, soy sauce, honey or sugar, green onion, garlic, sesame seeds, black pepper"
+닭갈비,main_ingredients,"chicken, gochujang, cabbage, rice cake, sweet potato","chicken, gochujang, cabbage, rice cake, sweet potato, carrot"
+떡갈비,main_ingredients,"minced beef, pork (sometimes), soy sauce","minced beef short rib, soy sauce, garlic, pork (optional)"
+제육볶음,romanization,Jeyuk-bokkeum,Jeyukbokkeum
+제육볶음,main_ingredients,"pork, gochujang, onion, green onion","pork, gochujang, ginger, onion, carrot, perilla leaves, cabbage (optional)"
+떡볶이,main_ingredients,"rice cake, fish cake, gochujang, anchovy broth","rice cake, gochujang, cabbage, onion, carrot, green onion, garlic, sugar, fish cake (optional), anchovy broth (optional)"
+떡볶이,seafood,yes,often
+잡채,main_ingredients,"glass noodles, spinach, carrot, mushroom, beef (often)","glass noodles, spinach, carrot, mushroom, beef (often), soy sauce"
+김치찌개,romanization,Kimchi-jjigae,Kimchijjigae
+김치찌개,description,"A spicy stew of aged kimchi with tofu, usually cooked with pork.","A spicy stew of aged kimchi with tofu, pork or seafood."
+김치찌개,main_ingredients,"kimchi, pork, tofu, green onion","kimchi, pork or seafood, tofu, green onion"
+김치찌개,seafood,trace,often
+된장찌개,romanization,Doenjang-jjigae,Doenjangjjigae
+된장찌개,main_ingredients,"soybean paste, tofu, zucchini, potato, anchovy broth","soybean paste, tofu, zucchini, potato (optional), anchovy broth or meat broth, clams (optional)"
+된장찌개,beef,no,often
+순두부찌개,romanization,Sundubu-jjigae,Sundubujjigae
+순두부찌개,description,"Spicy stew of silky soft tofu, often with seafood or pork and a raw egg.",Soft tofu stew with meat or clams and vegetables; egg and chili seasoning may be added.
+순두부찌개,main_ingredients,"soft tofu, chili oil, egg, clams or pork","soft tofu, broth, beef or clams or pork, vegetables, egg (optional), chili seasoning (optional)"
+순두부찌개,beef,no,often
+삼계탕,main_ingredients,"chicken, ginseng, sticky rice, jujube, garlic","chicken, ginseng, sticky rice, jujube, garlic, chestnut (optional)"
+곰탕_설렁탕,name_en,Beef bone soup,Beef soup / Ox bone soup
+곰탕_설렁탕,description,"Milky or clear broth simmered for hours from beef bones, served with sliced beef.","Gomtang is made by simmering beef, sometimes with bones; seolleongtang typically uses a milky beef bone broth. Both may be served with sliced beef and green onion."
+곰탕_설렁탕,main_ingredients,"beef bones, beef, green onion","beef (brisket or shank), beef bones (typical for seolleongtang), green onion, salt, black pepper, wheat noodles (optional)"
+감자탕,main_ingredients,"pork backbone, potato, perilla seeds, chili","pork backbone, potato, cabbage greens, perilla seeds, perilla leaves, green onion, garlic, chili"
+육개장,main_ingredients,"beef, bracken, green onion, chili","beef brisket, radish, bracken, taro stems, green onion, chili powder"
+미역국,romanization,Miyeok-guk,Miyeokguk
+미역국,description,Mild soup of seaweed simmered with beef or clams; eaten on birthdays.,"Seaweed simmered in beef, mussel or anchovy broth; traditionally eaten on birthdays."
+미역국,main_ingredients,"seaweed, beef or clams, sesame oil","seaweed, beef or mussels or anchovy broth, sesame oil (optional)"
+물냉면,romanization,Mul-naengmyeon,Mulnaengmyeon
+물냉면,description,"Chewy buckwheat noodles in icy, tangy beef broth, topped with egg and pear.",Cold buckwheat noodles in beef and dongchimi broth with radish and pear.
+물냉면,main_ingredients,"buckwheat noodles, beef broth, egg, cucumber, pear","buckwheat noodles, beef broth, dongchimi broth, radish, pear, egg (optional), cucumber (optional), mustard, vinegar"
+비빔냉면,romanization,Bibim-naengmyeon,Bibimnaengmyeon
+비빔냉면,description,"Cold chewy noodles mixed with a sweet, sour and spicy chili sauce.","Cold noodles mixed with spicy chili sauce, with optional beef or skate garnish."
+비빔냉면,main_ingredients,"buckwheat noodles, chili sauce, egg, cucumber","buckwheat noodles, gochujang sauce, egg, cucumber, radish, beef or skate (optional)"
+비빔냉면,seafood,no,often
+짜장면,main_ingredients,"wheat noodles, black bean paste, pork, onion","wheat noodles, chunjang (black bean paste), pork, onion, cabbage or zucchini (optional), potato (optional), green onion, cooking oil, sugar, starch (optional), cucumber (optional)"
+짬뽕,main_ingredients,"wheat noodles, squid, mussels, shrimp, pork (often), chili","wheat noodles, squid, mussels, shrimp (optional), pork (often), cabbage, onion, carrot, green onion, ginger, chili powder, cooking oil"
+칼국수,main_ingredients,"wheat noodles, zucchini, clams or anchovy broth","wheat noodles, zucchini, onion, green onion, anchovy broth or other broth, clams or other seafood (optional)"
+만두,description,"Dumplings filled with minced meat, tofu and vegetables; steamed, boiled or fried.","Dough wrappers filled with meat, tofu or vegetables, then steamed, boiled or fried."
+만두,main_ingredients,"pork, tofu, glass noodles, cabbage or kimchi","wheat flour wrappers, pork (optional), tofu, glass noodles, cabbage or kimchi, garlic, green onion, sesame oil, seafood (optional)"
+만두,pork,yes,often
+만두,seafood,no,often
+파전,main_ingredients,"green onion, flour, egg, seafood (often)","green onion (scallions), wheat flour or pancake mix, egg (optional), cooking oil, seafood (often), anchovy broth (optional)"
+계란말이,romanization,Gyeran-mari,Gyeranmari
+계란말이,main_ingredients,"egg, carrot, green onion","egg, carrot, green onion, onion, salt, cooking oil"
+보쌈,main_ingredients,"pork, napa cabbage, radish kimchi","pork, salted napa cabbage, seasoned radish, salted shrimp (optional)"
+보쌈,seafood,trace,often
+족발,description,"Pig's feet braised in soy sauce and spices, sliced and served cold.","Pig's feet simmered with soy sauce and aromatics, then sliced."
+족발,main_ingredients,"pig's trotters, soy sauce, ginger","pig's trotters, soy sauce, ginger, garlic, onion"
+찜닭,main_ingredients,"chicken, soy sauce, glass noodles, potato, dried chili","chicken, soy sauce, glass noodles, vegetables, potato, dried chili (optional)"
+양념치킨,main_ingredients,"chicken, gochujang, garlic, syrup","chicken, wheat flour, soy sauce or gochujang, garlic, syrup (optional)"
+배추김치,romanization,Baechu-kimchi,Baechukimchi
+배추김치,main_ingredients,"napa cabbage, chili flakes, garlic, fish sauce, salted shrimp","napa cabbage, salt, radish, chili flakes, garlic, salted seafood (fish sauce or salted shrimp)"
+배추김치,seafood,trace,yes

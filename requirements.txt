@@ -1,0 +1,13 @@
+# Google Colab (T4 GPU) 기준. 노트북 첫 셀에서 설치합니다.
+transformers>=4.49
+accelerate
+bitsandbytes
+peft
+qwen-vl-utils
+gradio
+torch
+torchvision
+pandas
+numpy
+matplotlib
+pillow

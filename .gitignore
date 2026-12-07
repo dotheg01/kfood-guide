@@ -1,0 +1,6 @@
+# AI Hub 원본 이미지와 어댑터 가중치는 올리지 않음
+kfood_*/
+adapters/
+*.zip
+__pycache__/
+.ipynb_checkpoints/
