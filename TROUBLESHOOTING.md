@@ -26,3 +26,5 @@
 | 12/6 | 결과 셀에서 `TypeError: 'str' object does not support item assignment` | 결과를 모으는 딕셔너리 이름 `out`을 반복문 안의 `for key, out in ...`이 덮어씀 | 변수 이름을 `RES`로 변경 |
 | 12/6 | 실전 테스트에서 직접 촬영 사진만 정확도가 낮음 (50% vs 블로그 85%) | 제출물 정리 중 발견: 아이폰 사진 13장 중 12장이 EXIF 회전값 6(90° 회전)으로 저장돼 있는데, `qwen-vl-utils`의 `fetch_image`는 EXIF 회전을 적용하지 않음 → 모델은 옆으로 누운 사진을 봄 (AI Hub 사진은 1,240장 중 1장만 회전값 있음) | 사진을 `ImageOps.exif_transpose`로 바로 세워 노트북 07·08 다시 실행. 데모도 업로드 사진에 같은 처리 추가 |
 | 12/6 | 노트북 08(잘라내기) 실행 중 "GPU 백엔드를 할당하지 못했습니다" | 하루 약 6시간 사용 후 무료 Colab GPU 한도 | CPU 런타임 제안은 거절(3B 추론이 너무 느림), 다음 날 재실행 |
+| 12/7 | 노트북 08 `NameError: name 'PeftModel' is not defined` | 노트북 07의 셀을 재사용하면서 `from peft import PeftModel`이 들어 있던 셀을 빠뜨림 | 해당 셀에 import 추가 후 그 셀부터 재실행 (위치 찾기·잘라내기 결과는 이미 저장돼 있어 다시 안 함) |
+| 12/7 | 노트북 08 비교표에서 "원본"과 "잘라냄" 숫자가 완전히 같음 | 결과 저장 경로 치환이 노트북 07의 새 파일명(`my_photos_upright_results.csv`)과 맞지 않아, 잘라낸 결과가 원본 결과 파일을 덮어쓰고 그것을 다시 원본으로 읽음 | 잘라낸 결과는 `my_photos_crop_results.csv`로 따로 저장, 원본 결과는 노트북 07이 남긴 답변(`my_photos_upright_v3.jsonl`)과 점수로 다시 계산해 복구 |
